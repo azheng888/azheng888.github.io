@@ -18,6 +18,7 @@ h1 { font-size: 32px; margin: 0 0 24px; letter-spacing: -0.02em; }
 .code { font: 700 44px/1 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: 0.15em;
   background: var(--card); border-radius: 16px; padding: 24px 16px; margin: 0 0 24px; }
 p { color: var(--muted); margin: 0 0 12px; }
+a { color: var(--text); }
 </style>
 </head>
 <body>
@@ -25,6 +26,7 @@ p { color: var(--muted); margin: 0 0 12px; }
   <h1>Join on Miso</h1>
   <div class="code" id="code"></div>
   <p>Open this link on your iPhone with Miso installed, or enter the code in the app.</p>
+  <p>Don't have it yet? <a href="https://apps.apple.com/us/app/miso-for-two/id6830054851">Get Miso for Two on the App Store</a>.</p>
 </main>
 <script>
   const code = (new URLSearchParams(location.search).get("code") || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6);
